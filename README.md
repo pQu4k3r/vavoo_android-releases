@@ -1,6 +1,6 @@
 # Vavoo Stream – Android
 
-**Android app by Qu4k3** · ![version](https://img.shields.io/badge/version-1.4.0-8b3fd9) ![Android](https://img.shields.io/badge/Android-5.0%2B-3fdc8e) ![TV](https://img.shields.io/badge/Android%20TV-ready-5a8cff)
+**Android app by Qu4k3** · ![version](https://img.shields.io/badge/version-1.4.1-8b3fd9) ![Android](https://img.shields.io/badge/Android-5.0%2B-3fdc8e) ![TV](https://img.shields.io/badge/Android%20TV-ready-5a8cff)
 
 Live TV from Vavoo / Kool.to on your Android **phone, tablet and Android TV box** – a
 complete TV app: preview window, programme guide, recordings, pause live TV, multi-view,
@@ -21,14 +21,14 @@ add `https://github.com/pQu4k3r/vavoo_android-releases`.
 ## How it works
 
 - **Channels** – the app reads the channel list from geil.to (all countries), and from Vavoo's
-  catalog (vavoo.to, then kool.to) when geil.to is blocked or down. A channel that exists
+  catalog (vavoo.to, then kool.to, then vavoo.net) when geil.to is blocked or down. A channel that exists
   several times (`.b`, `.c`, `.s`, HD, HEVC, RAW, backup…) is shown as **one row**; when one source
   fails the next one is tried by itself.
 - **Token** – geil.to's streams need none. For Vavoo's, which give one stream per token and block
   anonymous viewers after a few minutes, the app gets its own signature and renews it in the
   background while you watch, record or cast, so streams don't stop after 10 minutes. Multi-view tiles, recordings, the Android TV input and casting each get a
   token of their own, so one never cuts another.
-- **geil.to → vavoo.to → kool.to** – when one is blocked or doesn't answer, the next is used automatically.
+- **geil.to → vavoo.to → kool.to → vavoo.net** – when one is blocked or doesn't answer, the next is used automatically.
   Optional **Secure DNS** for providers that block the names.
 - **Player** – Media3 / ExoPlayer with FFmpeg audio built in: Dolby (AC-3, E-AC-3), DTS and MP2 play
   even on devices that can't decode them. Automatic reconnects.
@@ -57,6 +57,13 @@ Real screenshots (Android emulator, live channels from the Vavoo catalog).
 | ![Orbit theme](screen/theme-orbit.jpg) | ![Settings](screen/settings.jpg) |
 
 ## What's new in 1.4
+
+**1.4.1** – **opens at once**: the channel list saved last time is shown straight away and the
+new one comes in behind it; a **welcome** on the first start (the look, your countries, a PIN
+for adult channels); **Settings → Factory reset**; **Options → Look up the programme** on IMDb
+or TMDB; **shortcuts on the app's icon** for your favourites (phones and tablets). Vavoo's
+channel index and its streams also from **vavoo.net and voltop.net** when vavoo.to fails, and
+vavoo.net for the catalog.
 
 **1.4.0** – easier to use: **"▶ Continue"** at the top of the main menu plays the last channel
 with one OK; on the first start only **your own country** is shown (YELLOW shows all);
