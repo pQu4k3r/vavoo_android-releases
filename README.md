@@ -1,6 +1,6 @@
 # Vavoo Stream – Android
 
-**Android app by Qu4k3** · ![version](https://img.shields.io/badge/version-1.4.1-8b3fd9) ![Android](https://img.shields.io/badge/Android-5.0%2B-3fdc8e) ![TV](https://img.shields.io/badge/Android%20TV-ready-5a8cff)
+**Android app by Qu4k3** · ![version](https://img.shields.io/badge/version-1.4.2-8b3fd9) ![Android](https://img.shields.io/badge/Android-5.0%2B-3fdc8e) ![TV](https://img.shields.io/badge/Android%20TV-ready-5a8cff)
 
 Live TV from Vavoo / Kool.to on your Android **phone, tablet and Android TV box** – a
 complete TV app: preview window, programme guide, recordings, pause live TV, multi-view,
@@ -57,6 +57,14 @@ Real screenshots (Android emulator, live channels from the Vavoo catalog).
 | ![Orbit theme](screen/theme-orbit.jpg) | ![Settings](screen/settings.jpg) |
 
 ## What's new in 1.4
+
+**1.4.2** – **On now** (main menu): what every channel of your countries shows right now, by
+theme – Sport, Movies, Series, News, Kids, Documentaries; **alerts** for a word ("Benfica",
+"Formula 1": Search → MENU, or Recordings → GREEN) that set a reminder or a recording for each
+programme with it; **record every episode** of a series (guide → OK); **audio delay** for lip
+sync with a soundbar (Settings or Options); **bigger subtitles** with a box or an outline;
+**Options → Open in another player** (VLC, MX Player, Kodi…); **favourites from the phone to
+the TV** with a QR code (Settings → Get favourites from another device).
 
 **1.4.1** – **opens at once**: the channel list saved last time is shown straight away and the
 new one comes in behind it; a **welcome** on the first start (the look, your countries, a PIN
